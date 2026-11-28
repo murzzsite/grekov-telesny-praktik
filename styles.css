@@ -116,6 +116,7 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
   .path__grid{grid-template-columns:96px 1fr;grid-template-areas:"art head" "art cards";gap:16px;align-content:center;height:90vh;grid-template-rows:auto 1fr;align-items:start}
   .path__art{height:min(70vh,520px)}
   .path__head h2{font-size:26px}.path__sub{font-size:15px;margin-top:8px}
+  .path__pin{align-items:flex-start;padding-top:72px}.path__grid{height:auto}.path__sub{display:none}
   .path__cards{min-height:300px}
   .pc{padding:18px}
 }
