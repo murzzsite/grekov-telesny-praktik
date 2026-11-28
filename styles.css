@@ -119,5 +119,6 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
   .path__cards{min-height:300px}
   .pc{padding:18px}
 }
+@media (max-width:480px){.logo span{display:none}.btn--sm{white-space:nowrap}}
 @media (max-width:420px){.facts{grid-template-columns:1fr 1fr}.btn{padding:0 20px}}
 @media (prefers-reduced-motion:reduce){.pc,.v,.bar{transition:none}}
