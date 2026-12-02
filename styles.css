@@ -42,7 +42,7 @@ a{color:inherit}
 .node.on circle{fill:var(--ochre);stroke:var(--ochre)}.node.on text{fill:#fff}
 
 .meet{padding:clamp(56px,8vw,104px) 0;background:var(--paper);border-block:1px solid var(--line)}
-.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .steps li{display:grid;gap:14px;align-content:start;border-top:2px solid var(--green);padding-top:18px}
 .steps .n{font:500 40px var(--ff-s);color:var(--ochre);line-height:1}
 .steps p{color:var(--mute);margin-top:8px;font-size:17px}
