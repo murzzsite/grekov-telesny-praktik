@@ -123,3 +123,4 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
 @media (max-width:480px){.logo span{display:none}.btn--sm{white-space:nowrap}}
 @media (max-width:420px){.facts{grid-template-columns:1fr 1fr}.btn{padding:0 20px}}
 @media (prefers-reduced-motion:reduce){.pc,.v,.bar{transition:none}}
+.pc__link{display:inline-block;margin-top:14px;font-weight:600;color:var(--green);text-decoration:underline;text-underline-offset:3px}
