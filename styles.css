@@ -47,7 +47,7 @@ a{color:inherit}
 .steps .n{font:500 40px var(--ff-s);color:var(--ochre);line-height:1}
 .steps p{color:var(--mute);margin-top:8px;font-size:17px}
 
-.path{position:relative;height:420vh}
+.path{position:relative;height:500vh}
 .path__pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
 .path__grid{display:grid;grid-template-columns:1fr 200px 1.1fr;gap:clamp(16px,4vw,56px);align-items:center;height:min(780px,92vh);grid-template-areas:"head art cards";position:relative}
 .path__head{grid-area:head}.path__sub{margin-top:16px;color:var(--mute);max-width:24em}

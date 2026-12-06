@@ -60,13 +60,13 @@ const TG_LINK = 'https://t.me/kineziolog_msk';
   // сцена пути: скролл включает позвонки и карточки
   safe(() => {
     const sec = $('#path'), svg = $('#pathSpine'); if (!sec || !svg) return;
-    const cards = $$('.pc', sec), NODES = [0, 4, 8, 12, 16];
+    const cards = $$('.pc', sec), NODES = [0, 4, 8, 12, 16, 20];
     if (reduce) { sec.classList.add('static'); return; }
-    const S = spine(svg, 17, 200, NODES), prog = $('#pathBar');
+    const S = spine(svg, 21, 200, NODES), prog = $('#pathBar');
     let cur = -1;
     const upd = () => {
       const r = sec.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
-      const idx = Math.min(4, Math.floor(p * 5));
+      const idx = Math.min(5, Math.floor(p * 6));
       prog.style.transform = 'scaleX(' + p.toFixed(3) + ')';
       if (idx === cur) return; cur = idx;
       cards.forEach((c, i) => c.classList.toggle('on', i === idx));
