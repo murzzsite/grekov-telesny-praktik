@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Набор для запуска бота · Телесный Практик · Павел Греков</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;background:#EEF2EC;color:#1F2D28;font:17px/1.55 'Onest',system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:36px 18px 64px}
+h1,h2{font-family:'Onest',system-ui,sans-serif;line-height:1.15;overflow-wrap:break-word}h1{font-size:clamp(25px,6vw,42px);margin:0 0 12px}h2{font-size:clamp(20px,4.5vw,26px);margin:44px 0 14px;border-top:2px solid #2F4A3F;padding-top:18px}
+.post{white-space:pre-wrap;overflow-wrap:anywhere;background:#F8FAF6;padding:20px;border-radius:12px;margin:0 0 14px;border:1px solid #D3DCD2}
+.b{display:inline-block;background:#2F4A3F;color:#fff;border:0;border-radius:8px;padding:12px 20px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.b:focus-visible{outline:3px solid #1F2D28;outline-offset:2px}
+.st{margin:0 0 26px}.st h3{margin:0 0 8px;font-size:18px}
+.q{max-width:300px;text-align:center}.q img{width:100%;height:auto;background:#fff;border-radius:12px;display:block;margin-bottom:12px;border:1px solid #D3DCD2}
+a{color:#2F4A3F}.b{color:#fff}.mute{color:#5B6B63}</style></head><body><main>
+<h1>Набор для запуска бота</h1>
+<p>Телесный Практик · Павел Греков. Бот: <a href="https://t.me/Kineziologmsk_bot">t.me/Kineziologmsk_bot</a></p>
+<h2>Пост на страницу или в канал</h2>
+<div class="post" id="post">Как не ошибиться с выбором обучения профессии, чтобы потом не жалеть о потраченных времени и деньгах?
+
+Я Павел Греков, кинезиолог из Москвы, больше четырёх лет веду обучение «Телесный Практик». Для тех, кто присматривается к обучению, собрал короткую игру в Telegram. В конце вы получите гайд «7 ловушек при выборе обучения профессии».
+
+Это ориентир для выбора, а не консультация врача и не обещание результата.
+
+Запустить: https://t.me/Kineziologmsk_bot</div>
+<button class="b" id="copy" type="button">Скопировать текст</button>
+<h2>Три сторис</h2>
+<p class="mute">Тексты для сторис: накладывайте на свой фон или фото. В последней добавьте стикер-ссылку на бота.</p>
+<div class="st"><h3>Сторис 1</h3><div class="post" id="s1">Обучений много, а понятных критериев выбора почти нет. Программы выглядят убедительно, отзывы похожи друг на друга.
+
+Как не потратить деньги на то, что не станет профессией?</div><button class="b" type="button" data-st="s1">Скопировать сторис 1</button></div>
+<div class="st"><h3>Сторис 2</h3><div class="post" id="s2">Вопрос, который стоит задать до оплаты: что я буду уметь через год?
+
+Список тем и список навыков - не одно и то же.</div><button class="b" type="button" data-st="s2">Скопировать сторис 2</button></div>
+<div class="st"><h3>Сторис 3</h3><div class="post" id="s3">Собрал короткую игру и гайд «7 ловушек при выборе обучения профессии».
+
+Бот в Telegram: https://t.me/Kineziologmsk_bot
+Ссылка в стикере.</div><button class="b" type="button" data-st="s3">Скопировать сторис 3</button></div>
+
+<button class="b" id="cl" type="button">Скопировать ссылку на бота</button>
+<h2>QR-код на бота</h2>
+<p class="mute">Подойдёт для визитки, презентации и печати. Перед тиражом проверьте код камерой телефона.</p>
+<div class="q"><img src="launch/qr.png" alt="QR-код на бота t.me/Kineziologmsk_bot" width="444" height="444"><a class="b" href="launch/qr.png" download="qr-Kineziologmsk_bot.png">Скачать QR-код</a></div>
+</main><script>
+function cp(btn,text){var old=btn.textContent;function ok(){btn.textContent='Скопировано';setTimeout(function(){btn.textContent=old},1600)}
+function fb(){var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}
+navigator.clipboard?navigator.clipboard.writeText(text).then(ok,fb):fb()}
+document.getElementById('copy').onclick=function(){cp(this,document.getElementById('post').textContent)};
+document.getElementById('cl').onclick=function(){cp(this,'https://t.me/Kineziologmsk_bot')};
+document.querySelectorAll('[data-st]').forEach(function(b){b.onclick=function(){cp(this,document.getElementById(this.dataset.st).textContent)}});
+</script></body></html>
