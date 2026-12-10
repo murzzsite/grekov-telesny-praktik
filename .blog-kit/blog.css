@@ -89,3 +89,6 @@
   .b-cta { padding: 24px 20px; }
   .b-home { padding: 56px 0; }
 }
+
+/* на страницах блога шапка сайта видна сразу */
+.b-page .bar { transform: none; }
