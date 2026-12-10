@@ -90,5 +90,8 @@
   .b-home { padding: 56px 0; }
 }
 
+/* на страницах блога шапка сайта видна сразу */
+.b-page .bar { transform: none; }
+
 /* тема сайта */
 :root{--b-accent:var(--mk-accent);--b-bg:var(--bg);--b-surface:var(--mk-surface);--b-ink:var(--ink);--b-soft:var(--mk-muted);--b-line:var(--line);--b-accent-soft:color-mix(in srgb, var(--mk-accent) 10%, #ffffff)}
