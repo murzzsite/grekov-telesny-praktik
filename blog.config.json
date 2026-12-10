@@ -1,0 +1,40 @@
+{
+  "siteName": "Павел Греков",
+  "siteUrl": "https://murzzsite.github.io/grekov-telesny-praktik",
+  "lang": "ru",
+  "repo": "murzzsite/grekov-telesny-praktik",
+  "ref": "X764UHY43V",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи об обучении профессии «Телесный Практик» в Москве.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Павел Греков",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Приходите на знакомство с методом",
+  "ctaText": "Оставьте контакт, и с вами свяжутся, чтобы согласовать встречу в Москве или подсказать формат для вашего города.",
+  "ctaButton": "Записаться на знакомство",
+  "ctaUrl": "/#form",
+  "disclaimer": "Статья информационная. Обучение не заменяет консультацию врача и не обещает результатов лечения.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "20d70a7fa6fdd9164a6c24243ea849c8",
+  "previewSecret": "fefa261133cd0381",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--mk-muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
