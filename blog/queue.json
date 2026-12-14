@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/grekov-telesny-praktik",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "awaiting": [
     {
       "slug": "kak-prohodit-obuchenie-telesnyy-praktik",
@@ -17,6 +17,14 @@
       "description": "На что смотреть при выборе обучения телесным практикам: преподаватель, формат, материалы, практика и возможность увидеть метод до оплаты.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://murzzsite.github.io/grekov-telesny-praktik/blog/preview/f018a00b6b30/kak-vybrat-obuchenie-telesnym-praktikam/"
+    },
+    {
+      "slug": "komu-podoydet-obuchenie-telesnyy-praktik",
+      "path": "articles/komu-podoydet-obuchenie-telesnyy-praktik.md",
+      "title": "Кому подойдёт обучение «Телесный Практик»",
+      "description": "Обучение «Телесный Практик» для новичков, массажистов, остеопатов, психологов и родителей: с каким запросом приходить и как проверить себя.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/grekov-telesny-praktik/blog/preview/b7a470034562/komu-podoydet-obuchenie-telesnyy-praktik/"
     }
   ],
   "scheduled": [],
