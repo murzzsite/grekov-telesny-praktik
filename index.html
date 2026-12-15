@@ -124,7 +124,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;500;600&family=Onest:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261215">
 <link rel="stylesheet" href="blog/blog.css">
 <script src="motion.js" defer></script>
 <script src="script.js" defer></script>
@@ -235,6 +235,19 @@
     <details data-reveal><summary>Как понять, что мне подходит?</summary><p>Прийти на живую встречу. Для проверки можно также взять <a href="https://kineziologpavelgrekov.ru/tek" target="_blank" rel="noopener">курс ТЭК</a> в записи за 1 490 ₽.</p></details>
   </div>
 </section>
+
+<section class="gift" id="gift" aria-labelledby="giftT">
+  <div class="wrap gift__in">
+    <div data-reveal>
+      <h2 id="giftT">Сеанс в подарок к Новому году</h2>
+      <p>Близкому человеку можно подарить сеанс у Павла Грекова в Москве. Напишите, для кого подарок, а номинал и срок действия согласуете с Павлом.</p>
+      <button type="button" class="btn" id="giftBtn">Спросить сертификат</button>
+    </div>
+    <figure data-reveal><img src="sertifikat/obrazec.jpg" width="1100" height="780" loading="lazy" alt="Сертификат на сеанс у Павла Грекова, образец"><figcaption>Так выглядит сертификат. На картинке образец, настоящий выдаётся лично.</figcaption></figure>
+  </div>
+</section>
+
+<script>document.getElementById('giftBtn').addEventListener('click',function(){var f=document.getElementById('leadForm'),c=f.elements.comment;if(!c.value)c.value='Хочу подарить сертификат на сеанс';document.getElementById('form').scrollIntoView({behavior:'smooth'});f.elements.name.focus({preventScroll:true});});</script>
 
 <section class="signup" id="form">
   <div class="wrap signup__in">
