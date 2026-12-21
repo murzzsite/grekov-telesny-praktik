@@ -1,6 +1,6 @@
 {
   "site": "https://murzzsite.github.io/grekov-telesny-praktik",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awaiting": [
     {
       "slug": "kak-vybrat-obuchenie-telesnym-praktikam",
@@ -19,14 +19,14 @@
       "preview_url": "https://murzzsite.github.io/grekov-telesny-praktik/blog/preview/b7a470034562/komu-podoydet-obuchenie-telesnyy-praktik/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "zhivaya-vstrecha-telesnyy-praktik",
       "title": "Живая встреча в Москве: как познакомиться с методом «Телесный Практик»",
+      "url": "https://murzzsite.github.io/grekov-telesny-praktik/blog/zhivaya-vstrecha-telesnyy-praktik/",
       "date": "2026-12-21"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kak-prohodit-obuchenie-telesnyy-praktik",
       "title": "Как проходит обучение «Телесный Практик»: формат и тарифы",
