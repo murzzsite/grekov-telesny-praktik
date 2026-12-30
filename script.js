@@ -1,4 +1,26 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/X764UHY43V';
+
+// Only attribute a lead to one of this site's published checklist links.
+// Do not forward visitor-supplied query strings or store identifiers.
+function tagChecklistLead(lead) {
+  const params = new URLSearchParams(location.search);
+  const one = key => params.getAll(key).length === 1 ? params.get(key) : '';
+  if (one('utm_campaign') !== 'start27') return;
+  const labels = new Map([
+    ["max_1/channel", "MAX · Москвичка · Московская Афиша"],
+    ["max_2/channel", "MAX · Афиша Москва"],
+    ["max_3/channel", "MAX · Будет лучше. Психология и саморазвитие"],
+    ["max_4/channel", "MAX · Cтиль, психология, быт · Womans"],
+    ["qr/offline", "QR-код"],
+    ["vk/post", "ВКонтакте"],
+    ["partner/referral", "Партнёр"],
+    ["maps/profile", "Карты"],
+    ["message/reply", "Личное сообщение"],
+    ["checklist/referral", "Памятка без метки площадки"]
+  ]);
+  const channel = labels.get(one('utm_source') + '/' + one('utm_medium'));
+  if (channel) lead['Метка источника'] = channel;
+}
 const TG_LINK = 'https://t.me/kineziolog_msk';
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -94,6 +116,7 @@ const TG_LINK = 'https://t.me/kineziolog_msk';
     btn.disabled = true; btn.textContent = 'Отправляем...';
     const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 8000);
     try {
+      tagChecklistLead(payload);
       const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), signal: ctrl.signal });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       msg.textContent = 'Заявка отправлена. Скоро свяжемся.'; form.reset();
