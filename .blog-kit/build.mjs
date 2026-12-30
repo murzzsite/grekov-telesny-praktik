@@ -154,7 +154,10 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="ru_RU">
-${ogImage ? `<meta property="og:image" content="${ogImage}">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">` : `<meta property="og:image" content="${SITE}/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Телесный Практик. Очное знакомство с методом в Москве с кинезиологом Павлом Грековым.">`}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} - блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
