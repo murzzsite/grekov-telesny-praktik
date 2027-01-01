@@ -214,6 +214,8 @@ const TG_LINK = 'https://t.me/kineziolog_msk';
       tagChecklistLead(payload);
       const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), signal: ctrl.signal });
       if (!r.ok) throw new Error('HTTP ' + r.status);
+      const receipt = await r.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
       msg.textContent = 'Заявка отправлена. Скоро свяжемся.'; form.reset();
     } catch (err) {
       showContactDraft(msg, chatDraft, TG_LINK);
